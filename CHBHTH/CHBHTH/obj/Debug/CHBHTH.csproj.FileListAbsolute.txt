@@ -1,0 +1,874 @@
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\CHBHTH.dll.config
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\CHBHTH.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\CHBHTH.pdb
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\csc.exe
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\csc.exe.config
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\csc.rsp
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\csi.exe
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\csi.exe.config
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\csi.rsp
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Managed.Core.targets
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.AppContext.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Collections.Immutable.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Console.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Globalization.Calendars.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.IO.Compression.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.IO.FileSystem.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Net.Http.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Net.Sockets.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Reflection.Metadata.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.ValueTuple.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XmlDocument.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XPath.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\vbc.exe
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\vbc.exe.config
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\vbc.rsp
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\VBCSCompiler.exe
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\roslyn\VBCSCompiler.exe.config
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\Antlr3.Runtime.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\EntityFramework.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\EntityFramework.SqlServer.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\Microsoft.Web.Infrastructure.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\Newtonsoft.Json.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\System.Web.Helpers.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\System.Web.Mvc.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\System.Web.Optimization.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\System.Web.Razor.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\System.Web.WebPages.Deployment.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\System.Web.WebPages.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\System.Web.WebPages.Razor.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\WebGrease.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\EntityFramework.xml
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\EntityFramework.SqlServer.xml
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\System.Web.Helpers.xml
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\System.Web.Mvc.xml
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\System.Web.Optimization.xml
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\System.Web.Razor.xml
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\System.Web.WebPages.xml
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\System.Web.WebPages.Deployment.xml
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\System.Web.WebPages.Razor.xml
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\Newtonsoft.Json.xml
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\Antlr3.Runtime.pdb
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\BuiNgocDuy\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.AssemblyReference.cache
+E:\BuiNgocDuy\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.CoreCompileInputs.cache
+E:\BuiNgocDuy\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.CopyComplete
+E:\BuiNgocDuy\CHBHTH\CHBHTH\obj\Debug\CHBHTH.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\obj\Debug\CHBHTH.pdb
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\CKFinder.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\CKFinder.pdb
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\PagedList.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\PagedList.Mvc.dll
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\PagedList.xml
+E:\BuiNgocDuy\CHBHTH\CHBHTH\bin\PagedList.Mvc.xml
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\CHBHTH.dll.config
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\CHBHTH.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\CHBHTH.pdb
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\csc.exe
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\csc.exe.config
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\csc.rsp
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\csi.exe
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\csi.exe.config
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\csi.rsp
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Managed.Core.targets
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.AppContext.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Collections.Immutable.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Console.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Globalization.Calendars.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.IO.Compression.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.IO.FileSystem.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Net.Http.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Net.Sockets.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Reflection.Metadata.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.ValueTuple.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XmlDocument.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XPath.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\vbc.exe
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\vbc.exe.config
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\vbc.rsp
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\VBCSCompiler.exe
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\VBCSCompiler.exe.config
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\Antlr3.Runtime.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\CKFinder.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\EntityFramework.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\EntityFramework.SqlServer.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Web.Infrastructure.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\Newtonsoft.Json.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\PagedList.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\PagedList.Mvc.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Helpers.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Mvc.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Optimization.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Razor.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.WebPages.Deployment.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.WebPages.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.WebPages.Razor.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\WebGrease.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\CKFinder.pdb
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\EntityFramework.xml
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\EntityFramework.SqlServer.xml
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\PagedList.xml
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\PagedList.Mvc.xml
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Helpers.xml
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Mvc.xml
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Optimization.xml
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Razor.xml
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.WebPages.xml
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.WebPages.Deployment.xml
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.WebPages.Razor.xml
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\Newtonsoft.Json.xml
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\Antlr3.Runtime.pdb
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.AssemblyReference.cache
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.CoreCompileInputs.cache
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.CopyComplete
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\obj\Debug\CHBHTH.dll
+D:\CSDLPhanTan\CHBHTH\CHBHTH\CHBHTH\obj\Debug\CHBHTH.pdb
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\CHBHTH.dll.config
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\CHBHTH.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\CHBHTH.pdb
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\csc.exe
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\csc.exe.config
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\csc.rsp
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\csi.exe
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\csi.exe.config
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\csi.rsp
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Managed.Core.targets
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.AppContext.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Collections.Immutable.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Console.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Globalization.Calendars.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.IO.Compression.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.IO.FileSystem.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Net.Http.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Net.Sockets.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Reflection.Metadata.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.ValueTuple.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XmlDocument.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XPath.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\vbc.exe
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\vbc.exe.config
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\vbc.rsp
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\VBCSCompiler.exe
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\roslyn\VBCSCompiler.exe.config
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\Antlr3.Runtime.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\CKFinder.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\EntityFramework.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\EntityFramework.SqlServer.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\Microsoft.Web.Infrastructure.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\Newtonsoft.Json.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\PagedList.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\PagedList.Mvc.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\System.Web.Helpers.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\System.Web.Mvc.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\System.Web.Optimization.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\System.Web.Razor.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\System.Web.WebPages.Deployment.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\System.Web.WebPages.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\System.Web.WebPages.Razor.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\WebGrease.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\CKFinder.pdb
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\EntityFramework.xml
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\EntityFramework.SqlServer.xml
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\PagedList.xml
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\PagedList.Mvc.xml
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\System.Web.Helpers.xml
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\System.Web.Mvc.xml
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\System.Web.Optimization.xml
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\System.Web.Razor.xml
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\System.Web.WebPages.xml
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\System.Web.WebPages.Deployment.xml
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\System.Web.WebPages.Razor.xml
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\Newtonsoft.Json.xml
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\Antlr3.Runtime.pdb
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.AssemblyReference.cache
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.CoreCompileInputs.cache
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.CopyComplete
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\obj\Debug\CHBHTH.dll
+D:\23_24_HK1\New folder\CHBHTH\CHBHTH\obj\Debug\CHBHTH.pdb
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\CHBHTH.dll.config
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\CHBHTH.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\CHBHTH.pdb
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\csc.exe
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\csc.exe.config
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\csc.rsp
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\csi.exe
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\csi.exe.config
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\csi.rsp
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.AppContext.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Console.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.IO.Compression.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Net.Http.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Net.Sockets.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.ValueTuple.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XPath.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\vbc.exe
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\vbc.exe.config
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\vbc.rsp
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\VBCSCompiler.exe
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Antlr3.Runtime.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\CKFinder.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\EntityFramework.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\EntityFramework.SqlServer.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Newtonsoft.Json.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\PagedList.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\PagedList.Mvc.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Web.Helpers.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Web.Mvc.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Web.Optimization.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Web.Razor.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Web.WebPages.Deployment.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Web.WebPages.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Web.WebPages.Razor.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\WebGrease.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\CKFinder.pdb
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\EntityFramework.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\EntityFramework.SqlServer.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\PagedList.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\PagedList.Mvc.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Web.Helpers.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Web.Mvc.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Web.Optimization.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Web.Razor.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Web.WebPages.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Web.WebPages.Deployment.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Web.WebPages.Razor.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Newtonsoft.Json.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Antlr3.Runtime.pdb
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.AssemblyReference.cache
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.CoreCompileInputs.cache
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.CopyComplete
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\obj\Debug\CHBHTH.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\obj\Debug\CHBHTH.pdb
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\BouncyCastle.Cryptography.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.barcodes.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.bouncy-castle-connector.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.commons.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.forms.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.io.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.kernel.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.layout.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.pdfa.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.pdfua.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.sign.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.styledxmlparser.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.svg.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itextsharp.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Logging.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Options.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Primitives.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Buffers.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Memory.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Numerics.Vectors.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.ValueTuple.dll
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\BouncyCastle.Cryptography.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.barcodes.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.bouncy-castle-connector.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.commons.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.forms.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.io.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.kernel.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.layout.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.pdfa.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.pdfua.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.sign.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.styledxmlparser.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itext.svg.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\itextsharp.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Logging.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Options.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Primitives.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Buffers.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Diagnostics.DiagnosticSource.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Memory.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Numerics.Vectors.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\PREDATOR\Downloads\cuahangbanhoa asp\cuahangbanhoa asp\CHBHTH\CHBHTH\bin\System.ValueTuple.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\CHBHTH.dll.config
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\CHBHTH.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\CHBHTH.pdb
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\csc.exe
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\csc.exe.config
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\csc.rsp
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\csi.exe
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\csi.exe.config
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\csi.rsp
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Managed.Core.targets
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.AppContext.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Collections.Immutable.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Console.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Globalization.Calendars.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.IO.Compression.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.IO.FileSystem.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Net.Http.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Net.Sockets.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Reflection.Metadata.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.ValueTuple.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XmlDocument.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XPath.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\vbc.exe
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\vbc.exe.config
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\vbc.rsp
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\VBCSCompiler.exe
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\roslyn\VBCSCompiler.exe.config
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Antlr3.Runtime.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\BouncyCastle.Cryptography.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\CKFinder.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\EntityFramework.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\EntityFramework.SqlServer.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.barcodes.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.bouncy-castle-connector.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.commons.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.forms.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.io.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.kernel.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.layout.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.pdfa.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.pdfua.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.sign.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.styledxmlparser.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.svg.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itextsharp.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Extensions.DependencyInjection.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Logging.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Options.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Primitives.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Web.Infrastructure.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Newtonsoft.Json.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\PagedList.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\PagedList.Mvc.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Buffers.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Diagnostics.DiagnosticSource.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Memory.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Numerics.Vectors.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Threading.Tasks.Extensions.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.ValueTuple.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Web.Helpers.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Web.Mvc.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Web.Optimization.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Web.Razor.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Web.WebPages.Deployment.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Web.WebPages.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Web.WebPages.Razor.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\WebGrease.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\BouncyCastle.Cryptography.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\CKFinder.pdb
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\EntityFramework.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\EntityFramework.SqlServer.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.barcodes.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.bouncy-castle-connector.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.commons.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.forms.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.io.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.kernel.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.layout.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.pdfa.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.pdfua.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.sign.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.styledxmlparser.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itext.svg.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\itextsharp.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Extensions.DependencyInjection.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Logging.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Options.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Primitives.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Newtonsoft.Json.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\PagedList.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\PagedList.Mvc.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Buffers.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Diagnostics.DiagnosticSource.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Memory.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Numerics.Vectors.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Threading.Tasks.Extensions.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.ValueTuple.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Web.Helpers.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Web.Mvc.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Web.Optimization.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Web.Razor.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Web.WebPages.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Web.WebPages.Deployment.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\System.Web.WebPages.Razor.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Antlr3.Runtime.pdb
+D:\CNPM_LT\CHBHTH\CHBHTH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\CNPM_LT\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.AssemblyReference.cache
+D:\CNPM_LT\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.CoreCompileInputs.cache
+D:\CNPM_LT\CHBHTH\CHBHTH\obj\Debug\CHBHTH.dll
+D:\CNPM_LT\CHBHTH\CHBHTH\obj\Debug\CHBHTH.pdb
+D:\CNPM_LT\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.Up2Date
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\CHBHTH.dll.config
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\CHBHTH.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\CHBHTH.pdb
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\csc.exe
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\csc.exe.config
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\csc.rsp
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\csi.exe
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\csi.exe.config
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\csi.rsp
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.AppContext.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Collections.Immutable.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Console.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Globalization.Calendars.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.IO.Compression.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.IO.FileSystem.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Net.Http.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Net.Sockets.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Reflection.Metadata.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.ValueTuple.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XPath.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\vbc.exe
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\vbc.exe.config
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\vbc.rsp
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\VBCSCompiler.exe
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\roslyn\VBCSCompiler.exe.config
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Antlr3.Runtime.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\BouncyCastle.Cryptography.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\CKFinder.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\EntityFramework.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\EntityFramework.SqlServer.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.barcodes.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.bouncy-castle-connector.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.commons.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.forms.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.io.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.kernel.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.layout.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.pdfa.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.pdfua.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.sign.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.styledxmlparser.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.svg.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itextsharp.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Extensions.DependencyInjection.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Logging.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Options.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Primitives.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Web.Infrastructure.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Newtonsoft.Json.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\PagedList.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\PagedList.Mvc.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Buffers.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Diagnostics.DiagnosticSource.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Memory.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Numerics.Vectors.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Threading.Tasks.Extensions.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.ValueTuple.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Helpers.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Mvc.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Optimization.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Razor.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.WebPages.Deployment.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.WebPages.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.WebPages.Razor.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\WebGrease.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\BouncyCastle.Cryptography.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\CKFinder.pdb
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\EntityFramework.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\EntityFramework.SqlServer.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.barcodes.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.bouncy-castle-connector.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.commons.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.forms.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.io.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.kernel.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.layout.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.pdfa.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.pdfua.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.sign.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.styledxmlparser.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itext.svg.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\itextsharp.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Extensions.DependencyInjection.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Logging.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Options.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Extensions.Primitives.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Newtonsoft.Json.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\PagedList.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\PagedList.Mvc.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Buffers.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Diagnostics.DiagnosticSource.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Memory.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Numerics.Vectors.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Threading.Tasks.Extensions.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.ValueTuple.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Helpers.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Mvc.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Optimization.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.Razor.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.WebPages.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.WebPages.Deployment.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Web.WebPages.Razor.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Antlr3.Runtime.pdb
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.AssemblyReference.cache
+D:\Download\CHBHTH\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.CoreCompileInputs.cache
+D:\Download\CHBHTH\CHBHTH\CHBHTH\obj\Debug\CHBHTH.csproj.Up2Date
+D:\Download\CHBHTH\CHBHTH\CHBHTH\obj\Debug\CHBHTH.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\obj\Debug\CHBHTH.pdb
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\selenium-manager\linux\selenium-manager
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\selenium-manager\macos\selenium-manager
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\selenium-manager\windows\selenium-manager.exe
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Text.Encodings.Web.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Text.Json.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\WebDriver.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\WebDriver.Support.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Text.Encodings.Web.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Text.Json.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\WebDriver.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\WebDriver.Support.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\NUnit3.TestAdapter.pdb
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\nunit.engine.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\nunit.engine.api.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\nunit.engine.core.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\testcentric.engine.metadata.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\NUnit3.TestAdapter.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.ApplicationInsights.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Testing.Extensions.MSBuild.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Testing.Extensions.Telemetry.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Testing.Extensions.TrxReport.Abstractions.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Testing.Extensions.VSTestBridge.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Testing.Platform.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.TestPlatform.CoreUtilities.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.TestPlatform.PlatformAbstractions.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\nunit.framework.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\nunit.framework.legacy.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Collections.Immutable.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Reflection.Metadata.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.ApplicationInsights.pdb
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.ApplicationInsights.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Testing.Extensions.MSBuild.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Testing.Extensions.Telemetry.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Testing.Extensions.TrxReport.Abstractions.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Testing.Extensions.VSTestBridge.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Testing.Platform.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\nunit.framework.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\nunit.framework.legacy.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Collections.Immutable.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Reflection.Metadata.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\cs\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\de\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\es\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\fr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\it\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ja\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ko\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\pl\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\pt-BR\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ru\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\tr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\zh-Hans\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\zh-Hant\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\cs\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\de\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\es\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\fr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\it\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ja\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ko\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\pl\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\pt-BR\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ru\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\tr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\zh-Hans\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\zh-Hant\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\cs\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\de\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\es\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\fr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\it\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ja\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ko\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\pl\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\pt-BR\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ru\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\tr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\zh-Hans\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\zh-Hant\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\cs\Microsoft.Testing.Platform.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\de\Microsoft.Testing.Platform.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\es\Microsoft.Testing.Platform.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\fr\Microsoft.Testing.Platform.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\it\Microsoft.Testing.Platform.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ja\Microsoft.Testing.Platform.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ko\Microsoft.Testing.Platform.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\pl\Microsoft.Testing.Platform.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\pt-BR\Microsoft.Testing.Platform.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ru\Microsoft.Testing.Platform.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\tr\Microsoft.Testing.Platform.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\zh-Hans\Microsoft.Testing.Platform.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\zh-Hant\Microsoft.Testing.Platform.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ClosedXML.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ClosedXML.Parser.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\DocumentFormat.OpenXml.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\DocumentFormat.OpenXml.Framework.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ExcelNumberFormat.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Bcl.HashCode.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\RBush.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\SixLabors.Fonts.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ClosedXML.pdb
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ClosedXML.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ClosedXML.Parser.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\DocumentFormat.OpenXml.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\DocumentFormat.OpenXml.Framework.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ExcelNumberFormat.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.Bcl.HashCode.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\RBush.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\SixLabors.Fonts.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\EPPlus.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\EPPlus.Interfaces.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\EPPlus.System.Drawing.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.ComponentModel.Annotations.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Drawing.Common.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\EPPlus.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.IO.RecyclableMemoryStream.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Drawing.Common.pdb
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Drawing.Common.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ExcelDataReader.DataSet.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ExcelDataReader.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Text.Encoding.CodePages.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ExcelDataReader.pdb
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ExcelDataReader.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ExcelDataReader.DataSet.pdb
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ExcelDataReader.DataSet.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\System.Text.Encoding.CodePages.xml
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\cs\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\de\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\es\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\fr\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\it\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ja\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ko\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\pl\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\pt-BR\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\ru\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\tr\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\zh-Hans\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\zh-Hant\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+D:\Download\CHBHTH\CHBHTH\CHBHTH\bin\SeleniumExtras.WaitHelpers.dll
